@@ -1,0 +1,173 @@
+/* General Page Style */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #e0f2fe, #f0f9ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #222;
+  transition: background 1s ease;
+}
+
+/* Container Card */
+.container {
+  background: #f9fafb;
+  box-shadow: 10px 10px 20px #cbd5e1, -10px -10px 20px #ffffff;
+  border-radius: 25px;
+  padding: 40px;
+  width: 420px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+  box-shadow: 15px 15px 30px #cbd5e1, -15px -15px 30px #ffffff;
+}
+
+/* Title */
+.title {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Input Section */
+.new-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.new-list input {
+  padding: 12px 15px;
+  width: 65%;
+  border-radius: 15px;
+  border: none;
+  background: #f1f5f9;
+  box-shadow: inset 4px 4px 8px #cbd5e1, inset -4px -4px 8px #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.new-list input:focus {
+  background: #e0f2fe;
+  box-shadow: inset 2px 2px 5px #bae6fd, inset -2px -2px 5px #ffffff;
+}
+
+/* Button */
+#addListBtn {
+  padding: 12px 18px;
+  background: linear-gradient(145deg, #3b82f6, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 4px 4px 10px rgba(59, 130, 246, 0.4);
+  transition: all 0.3s ease;
+}
+
+#addListBtn:hover {
+  background: linear-gradient(145deg, #2563eb, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 15px rgba(59, 130, 246, 0.5);
+}
+
+#addListBtn:active {
+  transform: scale(0.97);
+  box-shadow: 2px 2px 8px rgba(59, 130, 246, 0.4);
+}
+
+/* Lists Container */
+.lists {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual List Box */
+.list {
+  background: #f8fafc;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 6px 6px 12px #cbd5e1, -6px -6px 12px #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.list:hover {
+  transform: scale(1.02);
+  box-shadow: 8px 8px 16px #cbd5e1, -8px -8px 16px #ffffff;
+}
+
+.list h2 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  color: #1d4ed8;
+  text-align: left;
+}
+
+/* Task Buttons */
+.add-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: #f1f5f9;
+  box-shadow: inset 3px 3px 6px #cbd5e1, inset -3px -3px 6px #ffffff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.add-task input:focus {
+  background: #e0f2fe;
+}
+
+/* Task Item */
+.task {
+  background: #ffffff;
+  padding: 10px 15px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  box-shadow: 3px 3px 6px #cbd5e1, -3px -3px 6px #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.task:hover {
+  transform: translateY(-3px);
+}
+
+.task span {
+  flex: 1;
+  text-align: left;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
